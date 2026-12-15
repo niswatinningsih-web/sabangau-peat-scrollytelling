@@ -17,15 +17,15 @@ Parser di browser mendukung format angka desimal dengan koma di dalam tanda kuti
 
 ### 1. Halaman Pembuka (_Hero Section_)
 
-![Halaman Pembuka](docs/halaman-pembuka.png)
+![Halaman Pembuka](docs/Halaman-Pembuka.png)
 
 ### 2. Narasi Bergulir (_Scrollytelling_) & Grafik Deret Waktu
 
-![Grafik Scrollytelling](docs/grafik-scrollytelling.png)
+![Grafik Scrollytelling](docs/Grafik-Scrollytelling.png)
 
 ### 3. Lab Evaluasi Imputasi & Klasifikasi Risiko
 
-![Lab Evaluasi dan Risiko](docs/lab-evaluasi-dan-risiko.png)
+![Lab Evaluasi dan Risiko](docs/Lab-Evaluasi-dan-Risiko.png)
 
 ## Menjalankan Lokal
 
