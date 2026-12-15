@@ -1,0 +1,1 @@
+Masukkan dataset resmi CSV 192 pengamatan harian Sabangau dari dosen ke folder ini dan beri nama sabangau_sample.csv. Jangan membuat atau mengganti dataset dengan data simulasi.
